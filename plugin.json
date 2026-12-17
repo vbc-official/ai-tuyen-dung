@@ -1,6 +1,6 @@
 {
   "name": "ai-tuyen-dung",
-  "displayName": "AI Tuyển Dụng - Viết mô tả công việc và tóm tắt hồ sơ ứng viên",
+  "displayName": "AI Tuyển Dụng - Write job descriptions and summarize candidate CVs | Viết mô tả công việc và tóm tắt hồ sơ ứng viên",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-tuyen-dung",
   "homepage": "https://github.com/vbc-official/ai-tuyen-dung",
-  "description": "Viết mô tả công việc và tóm tắt hồ sơ ứng viên. Dành cho Nhà tuyển dụng.",
+  "description": "Write job descriptions and summarize candidate CVs. Viết mô tả công việc và tóm tắt hồ sơ ứng viên. Target: Recruiters / Nhà tuyển dụng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Cần viết mới hoặc tối ưu JD để đăng tuyển trên TopCV, VietnamWorks, LinkedIn, CareerViet hoặc Facebook",

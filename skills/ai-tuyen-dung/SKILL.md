@@ -16,6 +16,8 @@ metadata:
 
 # AI Tuyển Dụng - Chuẩn Hóa Quy Trình Tuyển Dụng Từ JD Đến Offer
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này đồng hành cùng chuyên viên nhân sự (HR/TA) và nhà tuyển dụng tại Việt Nam trong toàn bộ vòng đời tuyển dụng: viết Mô tả công việc (JD) thu hút đúng người, sàng lọc và tóm tắt CV khách quan gửi Trưởng bộ phận (Hiring Manager), thiết kế câu hỏi phỏng vấn và soạn Thư mời nhận việc (Offer Letter) chuẩn chỉnh.
 
 ## Khi nào kích hoạt (When to Use)

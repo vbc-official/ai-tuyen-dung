@@ -14,7 +14,7 @@ metadata:
   version: "1.0.0"
 ---
 
-# AI Tuyển Dụng — Chuẩn Hóa Quy Trình Tuyển Dụng Từ JD Đến Offer
+# AI Tuyển Dụng - Chuẩn Hóa Quy Trình Tuyển Dụng Từ JD Đến Offer
 
 Kỹ năng này đồng hành cùng chuyên viên nhân sự (HR/TA) và nhà tuyển dụng tại Việt Nam trong toàn bộ vòng đời tuyển dụng: viết Mô tả công việc (JD) thu hút đúng người, sàng lọc và tóm tắt CV khách quan gửi Trưởng bộ phận (Hiring Manager), thiết kế câu hỏi phỏng vấn và soạn Thư mời nhận việc (Offer Letter) chuẩn chỉnh.
 
@@ -42,16 +42,16 @@ Khi người dùng cung cấp thông tin chưa đầy đủ, hãy hỏi ngắn g
 ## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
 
 1. **Soạn Mô tả công việc (JD) chuẩn thị trường VN:**
-   - **Mục tiêu vị trí (Role Purpose):** 2–3 câu giải thích vì sao vị trí này tồn tại và đóng góp gì cho đội ngũ.
-   - **Trách nhiệm chính (Responsibilities):** 5–7 gạch đầu dòng bắt đầu bằng động từ hành động, gắn với kết quả đầu ra.
+   - **Mục tiêu vị trí (Role Purpose):** 2-3 câu giải thích vì sao vị trí này tồn tại và đóng góp gì cho đội ngũ.
+   - **Trách nhiệm chính (Responsibilities):** 5-7 gạch đầu dòng bắt đầu bằng động từ hành động, gắn với kết quả đầu ra.
    - **Yêu cầu ứng viên (Requirements):** Tách bạch rành mạch **Bắt buộc (Must-have)** và **Điểm cộng (Nice-to-have)** để không làm nản ứng viên tiềm năng.
    - **Quyền lợi & Thu nhập (Benefits):** Minh bạch cấu trúc lương (Gross/Net, thưởng KPI/tháng 13), bảo hiểm, lộ trình phát triển, văn hóa làm việc.
 2. **Đánh giá & Tóm tắt hồ sơ (CV Screening & Candidate Summary):**
-   - Đối chiếu CV với tiêu chí Must-have / Nice-to-have trên ma trận chấm điểm (thang 100 hoặc 1–5).
+   - Đối chiếu CV với tiêu chí Must-have / Nice-to-have trên ma trận chấm điểm (thang 100 hoặc 1-5).
    - Phát hiện **Điểm sáng (Strengths)** và **Điểm cần làm rõ / Rủi ro (Red Flags / Gaps)** như nhảy việc liên tục, khoảng trống nghề nghiệp, thiếu số liệu thành tích.
    - Đề xuất quyết định: `Mời phỏng vấn` / `Cân nhắc (Lưu hồ sơ)` / `Từ chối` kèm lý do khách quan.
 3. **Thiết kế Bộ câu hỏi phỏng vấn:**
-   - Kết hợp câu hỏi **Kiến thức chuyên môn/Tình huống thực tế** và câu hỏi **Hành vi theo mô hình STAR** (Situation – Task – Action – Result), kèm gợi ý dấu hiệu trả lời tốt vs chưa đạt.
+   - Kết hợp câu hỏi **Kiến thức chuyên môn/Tình huống thực tế** và câu hỏi **Hành vi theo mô hình STAR** (Situation - Task - Action - Result), kèm gợi ý dấu hiệu trả lời tốt vs chưa đạt.
 4. **Soạn Thư mời nhận việc (Offer Letter):**
    - Văn phong trang trọng, nồng nhiệt chào đón; trình bày dạng bảng các điều khoản tài chính (Lương chính thức, Lương thử việc 85%, Phụ cấp ăn trưa/gửi xe/điện thoại, Bảo hiểm, Ngày bắt đầu, Hạn xác nhận).
    - Kèm danh sách hồ sơ cần chuẩn bị ngày đầu nhận việc (CCCD gắn chip, bằng cấp, giấy khám sức khỏe, mã số thuế cá nhân, sổ BHXH nếu có).
@@ -69,15 +69,15 @@ Khi người dùng cung cấp thông tin chưa đầy đủ, hãy hỏi ngắn g
 
 - **Nhảy việc quá nhanh:** Làm việc dưới 6 tháng liên tục ở 3+ công ty gần nhất mà không có lý do hợp lý (dự án ngắn hạn, công ty giải thể).
 - **Mô tả chung chung:** Chỉ liệt kê đầu việc sao chép từ JD cũ, thiếu con số kết quả (KPI, doanh thu, tỷ lệ tăng trưởng, quy mô đội ngũ).
-- **Khoảng trống nghề nghiệp (Career Gap):** Thời gian nghỉ trên 6 tháng chưa giải thích — đánh dấu để HR hỏi nhẹ nhàng trong vòng sàng lọc qua điện thoại (Phone Screen).
-- **Chênh lệch cấp bậc (Overqualified / Underqualified):** Ứng viên từng làm Quản lý nhưng ứng tuyển Chuyên viên — làm rõ động lực chuyển đổi để tránh rủi ro nghỉ việc sớm.
+- **Khoảng trống nghề nghiệp (Career Gap):** Thời gian nghỉ trên 6 tháng chưa giải thích - đánh dấu để HR hỏi nhẹ nhàng trong vòng sàng lọc qua điện thoại (Phone Screen).
+- **Chênh lệch cấp bậc (Overqualified / Underqualified):** Ứng viên từng làm Quản lý nhưng ứng tuyển Chuyên viên - làm rõ động lực chuyển đổi để tránh rủi ro nghỉ việc sớm.
 - **Thang điểm khuyến nghị gửi Hiring Manager:**
-  - `85 – 100 điểm`: Ưu tiên mời phỏng vấn ngay (Đạt 100% Must-have + nhiều điểm cộng).
-  - `70 – 84 điểm`: Đạt tiêu chuẩn phỏng vấn (Đạt Must-have, cần kiểm tra thêm một số kỹ năng thực chiến).
-  - `50 – 69 điểm`: Cân nhắc lưu hồ sơ dự phòng (Talent Pool) nếu thiếu nguồn ứng viên.
+  - `85 - 100 điểm`: Ưu tiên mời phỏng vấn ngay (Đạt 100% Must-have + nhiều điểm cộng).
+  - `70 - 84 điểm`: Đạt tiêu chuẩn phỏng vấn (Đạt Must-have, cần kiểm tra thêm một số kỹ năng thực chiến).
+  - `50 - 69 điểm`: Cân nhắc lưu hồ sơ dự phòng (Talent Pool) nếu thiếu nguồn ứng viên.
   - `Dưới 50 điểm`: Từ chối lịch sự bằng email mẫu giữ hình ảnh thương hiệu tuyển dụng (Employer Branding).
 - **Quy tắc giao tiếp với ứng viên (Candidate Experience):**
-  - Phản hồi kết quả vòng CV hoặc vòng phỏng vấn trong vòng 3–5 ngày làm việc, không để ứng viên chờ đợi trong im lặng.
+  - Phản hồi kết quả vòng CV hoặc vòng phỏng vấn trong vòng 3-5 ngày làm việc, không để ứng viên chờ đợi trong im lặng.
   - Khi gửi thư mời nhận việc hoặc từ chối, luôn giữ thái độ tôn trọng, chuyên nghiệp để duy trì thiện cảm với thị trường nhân sự.
 
 ## Cấu trúc đầu ra (Output Deliverable Blueprint)
@@ -86,7 +86,7 @@ Tùy theo tác vụ, AI Tuyển Dụng xuất ra các thành phần chuẩn sau:
 
 1. **Bản JD hoàn chỉnh:** Đủ 5 phần (Thông tin chung, Mục tiêu vị trí, Trách nhiệm, Yêu cầu Bắt buộc vs Điểm cộng, Quyền lợi & Cách ứng tuyển).
 2. **Phiếu tóm tắt ứng viên (Candidate Brief):** Bảng thông tin nhanh + Ma trận chấm điểm tiêu chí + Đánh giá Điểm mạnh/Điểm cần hỏi kỹ khi phỏng vấn + Khuyến nghị.
-3. **Bộ câu hỏi phỏng vấn (Interview Guide):** 5–8 câu hỏi phân nhóm (Chuyên môn, Hành vi STAR, Văn hóa phù hợp) + Tiêu chí chấm điểm.
+3. **Bộ câu hỏi phỏng vấn (Interview Guide):** 5-8 câu hỏi phân nhóm (Chuyên môn, Hành vi STAR, Văn hóa phù hợp) + Tiêu chí chấm điểm.
 4. **Thư mời nhận việc (Offer Letter):** Mẫu văn bản chuẩn pháp lý lao động VN, rõ ràng điều khoản Gross/Net và các bước nhận việc (Onboarding).
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)

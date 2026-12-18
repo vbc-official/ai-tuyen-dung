@@ -1,23 +1,23 @@
 ---
 name: ai-tuyen-dung
 description: >-
-  Use when applying AI Tuyển Dụng: Soạn mô tả công việc (JD) chuẩn thị trường Việt Nam, xây dựng ma trận chấm điểm CV, tóm tắt hồ sơ ứng viên gửi Hiring Manager, bộ câu hỏi phỏng vấn theo năng lực và thư mời nhận việc (Offer Letter).
+  Kích hoạt khi: Soạn mô tả công việc (JD) chuẩn thị trường Việt Nam, xây dựng ma trận chấm điểm CV, tóm tắt hồ sơ ứng viên gửi Hiring Manager, bộ câu hỏi phỏng vấn theo năng lực và thư mời nhận việc (Offer Letter).
 ---
 
 # AI Tuyển Dụng - Chuẩn Hóa Quy Trình Tuyển Dụng Từ JD Đến Offer
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này đồng hành cùng chuyên viên nhân sự (HR/TA) và nhà tuyển dụng tại Việt Nam trong toàn bộ vòng đời tuyển dụng: viết Mô tả công việc (JD) thu hút đúng người, sàng lọc và tóm tắt CV khách quan gửi Trưởng bộ phận (Hiring Manager), thiết kế câu hỏi phỏng vấn và soạn Thư mời nhận việc (Offer Letter) chuẩn chỉnh.
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Cần viết mới hoặc tối ưu JD để đăng tuyển trên TopCV, VietnamWorks, LinkedIn, CareerViet hoặc Facebook.
 - Cần đọc nhanh nhiều CV/hồ sơ ứng viên, chấm điểm mức độ phù hợp (Matching Score) và viết bản tóm tắt ngắn gọn trình Hiring Manager duyệt phỏng vấn.
 - Cần bộ câu hỏi phỏng vấn chuyên sâu (chuyên môn + hành vi STAR) kèm thang đánh giá cho vòng phỏng vấn.
 - Cần soạn Thư mời nhận việc (Offer Letter) rõ ràng về lương Gross/Net, thời gian thử việc, BHXH và các chế độ phúc lợi theo Bộ luật Lao động Việt Nam.
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Khi người dùng cung cấp thông tin chưa đầy đủ, hãy hỏi ngắn gọn hoặc áp dụng Smart Defaults và gắn thẻ `[Cần xác nhận]`:
 
@@ -31,7 +31,7 @@ Khi người dùng cung cấp thông tin chưa đầy đủ, hãy hỏi ngắn g
    - Họ tên ứng viên, vị trí, ngày nhận việc dự kiến, lương thử việc & lương chính thức (ghi rõ Gross hay Net), phụ cấp, người quản lý trực tiếp, hạn phản hồi Offer.
    - Smart Default: Nếu chưa có chính sách phụ cấp riêng, đặt placeholder `[Phụ cấp ăn trưa / gửi xe theo quy chế]` và nhắc HR kiểm tra lại mức đóng BHXH (trên lương cơ bản hay full lương).
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 1. **Soạn Mô tả công việc (JD) chuẩn thị trường VN:**
    - **Mục tiêu vị trí (Role Purpose):** 2-3 câu giải thích vì sao vị trí này tồn tại và đóng góp gì cho đội ngũ.
@@ -72,7 +72,7 @@ Khi người dùng cung cấp thông tin chưa đầy đủ, hãy hỏi ngắn g
   - Phản hồi kết quả vòng CV hoặc vòng phỏng vấn trong vòng 3-5 ngày làm việc, không để ứng viên chờ đợi trong im lặng.
   - Khi gửi thư mời nhận việc hoặc từ chối, luôn giữ thái độ tôn trọng, chuyên nghiệp để duy trì thiện cảm với thị trường nhân sự.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Tùy theo tác vụ, AI Tuyển Dụng xuất ra các thành phần chuẩn sau:
 
@@ -81,7 +81,7 @@ Tùy theo tác vụ, AI Tuyển Dụng xuất ra các thành phần chuẩn sau:
 3. **Bộ câu hỏi phỏng vấn (Interview Guide):** 5-8 câu hỏi phân nhóm (Chuyên môn, Hành vi STAR, Văn hóa phù hợp) + Tiêu chí chấm điểm.
 4. **Thư mời nhận việc (Offer Letter):** Mẫu văn bản chuẩn pháp lý lao động VN, rõ ràng điều khoản Gross/Net và các bước nhận việc (Onboarding).
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi gửi kết quả, đối chiếu đủ các tiêu chí sau và tham khảo mẫu tại [references/templates.md](./references/templates.md):
 

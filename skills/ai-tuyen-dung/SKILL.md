@@ -1,17 +1,7 @@
 ---
 name: ai-tuyen-dung
-description: "Soạn mô tả công việc (JD) chuẩn thị trường Việt Nam, xây dựng ma trận chấm điểm CV, tóm tắt hồ sơ ứng viên gửi Hiring Manager, bộ câu hỏi phỏng vấn theo năng lực và thư mời nhận việc (Offer Letter)."
-metadata:
-  code: "AI-29"
-  title: "AI Tuyển Dụng"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Nhà tuyển dụng"
-  menu_categories:
-    - "Business"
-    - "Documents"
-    - "Made for Vietnam"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Tuyển Dụng: Soạn mô tả công việc (JD) chuẩn thị trường Việt Nam, xây dựng ma trận chấm điểm CV, tóm tắt hồ sơ ứng viên gửi Hiring Manager, bộ câu hỏi phỏng vấn theo năng lực và thư mời nhận việc (Offer Letter).
 ---
 
 # AI Tuyển Dụng - Chuẩn Hóa Quy Trình Tuyển Dụng Từ JD Đến Offer

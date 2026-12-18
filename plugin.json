@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-tuyen-dung",
-  "homepage": "https://github.com/vbc-official/ai-tuyen-dung",
+  "homepage": "https://github.com/vbc-official",
   "description": "Write job descriptions and summarize candidate CVs. Viết mô tả công việc và tóm tắt hồ sơ ứng viên. Target: Recruiters / Nhà tuyển dụng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
